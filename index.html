@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#08131e"><meta name="description" content="Three districts. One AI crew. No clean exit. A playable original neon heist game."><link rel="icon" href="./assets/favicon.svg"><link rel="stylesheet" href="./styles.css"><title>Neon Heist: AI Crew</title></head><body>
+<canvas id="world" aria-label="Three-dimensional neon city simulation"></canvas>
+<div class="scanline" aria-hidden="true"></div>
+<div id="hud" hidden>
+ <header class="hud-top"><section class="hud-box vitals"><span class="label">RUNNER / INTEGRITY</span><div class="meter health"><i id="healthbar"></i><b id="healthtext">100</b></div><div class="meter energy"><i id="energybar"></i><b id="energytext">100</b></div><span id="shieldtext" class="micro"></span></section>
+ <section class="hud-box mission"><div class="mission-head"><span id="district" class="label"></span><b id="timer">00:00</b></div><div id="goals"></div><span id="modifier" class="micro"></span></section>
+ <section class="hud-box stats"><span class="label">HEIST SCORE</span><b id="score">0</b><span id="stars" aria-label="Alert level"></span><span id="combo" class="micro">CHAIN ×1</span><div class="combo-meter"><i id="combobar"></i></div></section></header>
+ <div class="mapbox hud-box" id="mapbox"><div class="label maplabel">TACTICAL FEED <span id="fps"></span></div><canvas id="minimap" width="180" height="124" aria-label="Minimap"></canvas></div>
+ <footer class="hud-bottom"><div class="mira hud-box"><div class="mira-icon"><span></span></div><div><span class="label">MIRA <span class="live">● LIVE</span></span><p id="miraline" aria-live="polite">Route loaded.</p></div></div><div class="actions hud-box"><div class="ability"><b id="dashstatus">READY</b><span>SHIFT / DASH</span></div><div class="ability"><b id="empstatus">2</b><span>SPACE / EMP</span></div><button id="pausebtn" aria-label="Pause">Ⅱ</button><button id="mutebtn" aria-label="Mute">♪</button><button id="fullbtn" aria-label="Fullscreen">⛶</button></div></footer>
+ <div id="interact" hidden>HOLD E / HACK</div><div id="touch" aria-label="Touch controls"><div id="joystick"><div id="stick"></div></div><div class="touch-actions"><button data-touch="dash">DASH</button><button data-touch="emp">EMP</button><button data-touch="hack">HACK</button></div></div>
+</div>
+<div id="interface"><main id="screen"></main></div>
+<script type="module" src="./src/main.js"></script></body></html>
